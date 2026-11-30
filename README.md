@@ -1,18 +1,18 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 30 Nov 2026, 04:09 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 01 Dec 2026, 05:14 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 74 (30-11):
-- [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/)
-- [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)
+### 📅 Assigned Problems for Day 75 (01-12):
+- [Number of Islands](https://leetcode.com/problems/number-of-islands/)
+- [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
 
 ---
 
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 0 | ❌ 0/2 (Pending) | 168 |
-| #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 1 | ❌ 0/2 (Pending) | 97 |
+| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 0 | ❌ 0/2 (Pending) | 170 |
+| #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 0 | ❌ 0/2 (Pending) | 97 |
 | #3 | **Deesha Kalantri** | [deesha_kalantri23](https://leetcode.com/deesha_kalantri23) | 0 | ❌ 0/2 (Pending) | 90 |
 | #4 | **shivanshi bakshi** | [shivanshibakshi](https://leetcode.com/shivanshibakshi) | 0 | ❌ 0/2 (Pending) | 66 |
 | #5 | **Apurv Sagare** | [johnsnow70](https://leetcode.com/johnsnow70) | 0 | ❌ 0/2 (Pending) | 59 |
