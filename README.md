@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 15 Dec 2026, 05:36 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 15 Dec 2026, 08:29 PM IST (Auto-syncs every 45 min)
 
 ### 📅 Assigned Problems for Day 87 (15-12):
 - [Longest Palindromic Subsequence](https://leetcode.com/problems/longest-palindromic-subsequence/)
