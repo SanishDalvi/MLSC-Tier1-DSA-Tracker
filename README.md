@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 16 Dec 2026, 02:44 PM IST (Auto-syncs every 45 min)
+> **Last Updated:** 16 Dec 2026, 08:46 PM IST (Auto-syncs every 45 min)
 
 ### 📅 Assigned Problems for Day 88 (16-12):
 - [Triangle](https://leetcode.com/problems/triangle/)
@@ -13,10 +13,10 @@
 | :---: | :--- | :--- | :---: | :--- | :---: |
 | #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 1 | ❌ 0/2 (Pending) | 200 |
 | #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 0 | ❌ 0/2 (Pending) | 112 |
-| #3 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 0 | ❌ 0/2 (Pending) | 92 |
+| #3 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 3 | ❌ 0/2 (Pending) | 95 |
 | #4 | **Deesha Kalantri** | [deesha_kalantri23](https://leetcode.com/deesha_kalantri23) | 0 | ❌ 0/2 (Pending) | 90 |
 | #5 | **shivanshi bakshi** | [shivanshibakshi](https://leetcode.com/shivanshibakshi) | 0 | ❌ 0/2 (Pending) | 71 |
-| #6 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 3 | ❌ 0/2 (Pending) | 65 |
+| #6 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 4 | ❌ 0/2 (Pending) | 66 |
 | #7 | **Apurv Sagare** | [johnsnow70](https://leetcode.com/johnsnow70) | 0 | ❌ 0/2 (Pending) | 60 |
 | #8 | **Aryan Patil** | [CDR_aryanPatil](https://leetcode.com/CDR_aryanPatil) | 0 | ❌ 0/2 (Pending) | 57 |
 | #9 | **Aditya Chandrajit Deore** | [Aditya_deore_](https://leetcode.com/Aditya_deore_) | 0 | ❌ 0/2 (Pending) | 47 |
