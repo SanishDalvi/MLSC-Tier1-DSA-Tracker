@@ -1,21 +1,21 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 24 Dec 2026, 12:50 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 24 Dec 2026, 02:19 AM IST (Auto-syncs every 45 min)
 
-### 📅 Assigned Problems for Day 94 (23-12):
-- [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/)
-- [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/)
+### 📅 Assigned Problems for Day 95 (24-12):
+- [Number of Islands](https://leetcode.com/problems/number-of-islands/)
+- [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)
 
 ---
 
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 1 | ❌ 0/2 (Pending) | 211 |
-| #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 1 | ❌ 0/2 (Pending) | 120 |
-| #3 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 2 | ❌ 0/2 (Pending) | 108 |
+| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 0 | ❌ 0/2 (Pending) | 211 |
+| #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 0 | ❌ 0/2 (Pending) | 120 |
+| #3 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 0 | ❌ 0/2 (Pending) | 108 |
 | #4 | **Deesha Kalantri** | [deesha_kalantri23](https://leetcode.com/deesha_kalantri23) | 0 | ❌ 0/2 (Pending) | 90 |
-| #5 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 1 | ❌ 0/2 (Pending) | 72 |
+| #5 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 0 | ❌ 0/2 (Pending) | 72 |
 | #6 | **shivanshi bakshi** | [shivanshibakshi](https://leetcode.com/shivanshibakshi) | 0 | ❌ 0/2 (Pending) | 71 |
 | #7 | **Apurv Sagare** | [johnsnow70](https://leetcode.com/johnsnow70) | 0 | ❌ 0/2 (Pending) | 60 |
 | #8 | **Aryan Patil** | [CDR_aryanPatil](https://leetcode.com/CDR_aryanPatil) | 0 | ❌ 0/2 (Pending) | 57 |
