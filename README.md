@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 25 Dec 2026, 08:17 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 25 Dec 2026, 03:03 PM IST (Auto-syncs every 45 min)
 
 ### 🌴 Rest / Holiday Day (Christmas)
 No mandatory problems scheduled for today.
@@ -14,7 +14,7 @@ No mandatory problems scheduled for today.
 | #2 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 0 | 🌴 Christmas | 121 |
 | #3 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 0 | 🌴 Christmas | 110 |
 | #4 | **Deesha Kalantri** | [deesha_kalantri23](https://leetcode.com/deesha_kalantri23) | 0 | 🌴 Christmas | 90 |
-| #5 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 0 | 🌴 Christmas | 73 |
+| #5 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 1 | 🌴 Christmas | 73 |
 | #6 | **shivanshi bakshi** | [shivanshibakshi](https://leetcode.com/shivanshibakshi) | 0 | 🌴 Christmas | 71 |
 | #7 | **Apurv Sagare** | [johnsnow70](https://leetcode.com/johnsnow70) | 0 | 🌴 Christmas | 60 |
 | #8 | **Aryan Patil** | [CDR_aryanPatil](https://leetcode.com/CDR_aryanPatil) | 0 | 🌴 Christmas | 57 |
