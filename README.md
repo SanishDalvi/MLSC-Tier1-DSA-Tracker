@@ -1,6 +1,6 @@
 # 🚀 MLSC DSA Tracker
 
-> **Last Updated:** 02 Jan 2027, 01:13 AM IST (Auto-syncs every 45 min)
+> **Last Updated:** 02 Jan 2027, 03:15 AM IST (Auto-syncs every 45 min)
 
 ### 🌴 Rest / Holiday Day (Rest Day)
 No mandatory problems scheduled for today.
@@ -10,9 +10,9 @@ No mandatory problems scheduled for today.
 ### 🏆 Team Leaderboard
 | Rank | Member | LeetCode Profile | Solved Today | Drive Status | Total All-Time Solved |
 | :---: | :--- | :--- | :---: | :--- | :---: |
-| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 1 | 🌴 Rest Day | 222 |
-| #2 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 3 | 🌴 Rest Day | 128 |
-| #3 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 1 | 🌴 Rest Day | 128 |
+| #1 | **Sanika Shinde** | [Sanika2506](https://leetcode.com/Sanika2506) | 0 | 🌴 Rest Day | 222 |
+| #2 | **Parth Popli** | [Parth_Popli](https://leetcode.com/Parth_Popli) | 0 | 🌴 Rest Day | 128 |
+| #3 | **Akshay Pote** | [Akshay_712](https://leetcode.com/Akshay_712) | 0 | 🌴 Rest Day | 128 |
 | #4 | **Deesha Kalantri** | [deesha_kalantri23](https://leetcode.com/deesha_kalantri23) | 0 | 🌴 Rest Day | 90 |
 | #5 | **Khushi Kolhe** | [kkhushi16](https://leetcode.com/kkhushi16) | 0 | 🌴 Rest Day | 73 |
 | #6 | **shivanshi bakshi** | [shivanshibakshi](https://leetcode.com/shivanshibakshi) | 0 | 🌴 Rest Day | 71 |
